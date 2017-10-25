@@ -11,3 +11,5 @@ Homeownership rates (2015) at the census tract level:  http://opendata.atlantare
 public assistance - http://opendata.atlantaregional.com/datasets/public-assistance
 
 Housing and Transportation Costs as a % of Income (2015):  http://opendata.atlantaregional.com/datasets/housing-and-transportation-affordability-type-1-families
+
+Code Violation: https://aca3.accela.com/ATLANTA_GA/Cap/CapHome.aspx?module=Enforcement&TabName=Enforcement
